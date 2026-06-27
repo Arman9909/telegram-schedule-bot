@@ -5,7 +5,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use Telegram\Bot\Api;
 
 // === НАСТРОЙКИ ===
-$telegramToken = '8209966982:AAGL6z6ivxS3qtkZlUx0TPHPpiYD0HR5BX0';
+$telegramToken = '8209966982:AAHa_7lL1uraYJzNmzj_uZbY80sv23IosWI';
 $excelFile     = 'Book 2.xlsx';
 
 // === ФУНКЦИЯ ПОИСКА РАСПИСАНИЯ ===
